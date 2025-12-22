@@ -1,0 +1,9 @@
+<resources>
+    <color name="primary">#3A72FF</color>
+    <color name="secondary">#F2F2F2</color>
+    <color name="textDark">#000000</color>
+    <color name="textLight">#7A7A7A</color>
+    <color name="background">#FFFFFF</color>
+    <color name="border">#E0E0E0</color>
+    <color name="danger">#FF4D4D</color>
+</resources>

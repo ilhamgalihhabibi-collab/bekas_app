@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.BekasApp">
+        <activity
+            android:name=".KategoriAdapter"
+            android:exported="false" />
+        <activity
+            android:name=".AboutActivity"
+            android:exported="false"
+            android:label="@string/title_activity_about"
+            android:theme="@style/Theme.BekasApp" />
+        <activity
+            android:name=".RatingActivity"
+            android:exported="false"
+            android:label="@string/title_activity_rating"
+            android:theme="@style/Theme.BekasApp" />
+        <activity
+            android:name=".MyProductActivity"
+            android:exported="false"
+            android:label="@string/title_activity_my_product"
+            android:theme="@style/Theme.BekasApp" />
+        <activity
+            android:name=".EditProfileActivity"
+            android:exported="false"
+            android:label="@string/title_activity_edit_profile"
+            android:theme="@style/Theme.BekasApp" />
+        <activity
+            android:name=".ProfileActivity"
+            android:exported="false"
+            android:label="@string/title_activity_profile"
+            android:theme="@style/Theme.BekasApp" />
+        <activity
+            android:name=".PostSuccessActivity"
+            android:exported="false"
+            android:label="@string/title_activity_post_success"
+            android:theme="@style/Theme.BekasApp" />
+        <activity
+            android:name=".PostStep2Activity"
+            android:exported="false"
+            android:label="@string/title_activity_post_step2"
+            android:theme="@style/Theme.BekasApp" />
+        <activity
+            android:name=".PostStep1Activity"
+            android:exported="false"
+            android:label="@string/title_activity_post_step1"
+            android:theme="@style/Theme.BekasApp" />
+        <activity
+            android:name=".CartActivity"
+            android:exported="false"
+            android:label="@string/title_activity_cart"
+            android:theme="@style/Theme.BekasApp" />
+        <activity
+            android:name=".ProductDetailActivity"
+            android:exported="false"
+            android:label="@string/title_activity_product_detail"
+            android:theme="@style/Theme.BekasApp" />
+        <activity
+            android:name=".SearchResultActivity"
+            android:exported="false"
+            android:label="@string/title_activity_search_result"
+            android:theme="@style/Theme.BekasApp" />
+        <activity
+            android:name=".SearchActivity"
+            android:exported="false"
+            android:label="@string/title_activity_search"
+            android:theme="@style/Theme.BekasApp" />
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false"
+            android:label="@string/title_activity_register"
+            android:theme="@style/Theme.BekasApp" />
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SplashActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HomeActivity"
+            android:exported="false"
+            android:label="@string/title_activity_home"
+            android:theme="@style/Theme.BekasApp" />
+        <activity
+            android:name=".LoginActivity.kt"
+            android:exported="false"
+            android:label="@string/title_activity_login_activity.kt"
+            android:theme="@style/Theme.BekasApp" />
+        <activity
+            android:name=".Splashactivity"
+            android:exported="false"
+            android:label="@string/title_activity_splashactivity"
+            android:theme="@style/Theme.BekasApp" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.BekasApp">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

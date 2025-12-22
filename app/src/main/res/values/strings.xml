@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">BekasApp</string>
+    <string name="title_activity_splashactivity">Splashactivity</string>
+    <string name="title_activity_login_activity.kt">LoginActivity.kt</string>
+    <string name="title_activity_register">RegisterActivity</string>
+    <string name="title_activity_home">HomeActivity</string>
+    <string name="title_activity_search">SearchActivity</string>
+    <string name="title_activity_search_result">SearchResultActivity</string>
+    <string name="title_activity_product_detail">ProductDetailActivity</string>
+    <string name="title_activity_cart">CartActivity</string>
+    <string name="title_activity_post_step1">PostStep1Activity</string>
+    <string name="title_activity_post_step2">PostStep2Activity</string>
+    <string name="title_activity_post_success">PostSuccessActivity</string>
+    <string name="title_activity_profile">ProfileActivity</string>
+    <string name="title_activity_edit_profile">EditProfileActivity</string>
+    <string name="title_activity_my_product">MyProductActivity</string>
+    <string name="title_activity_rating">RatingActivity</string>
+    <string name="title_activity_about">AboutActivity</string>
+</resources>
